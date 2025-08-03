@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teachers Verification</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .max {
+            background-color:#007bff ;
+            color: rgb(17, 2, 30);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            width: 50vw;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-image: url();
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-blend-mode: overlay;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .max h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .max h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+        }
+
+        .min {
+            position: absolute;
+            top: 50%;
+            left: 60%;
+            transform: translate(-50%, -50%);
+            border: 1px solid #ccc;
+            border-radius: 12px;
+            width: 400px;
+            padding: 30px;
+            background-color: #f8f9fa;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            margin-left:200px;
+        }
+
+        .min b {
+            font-size: 1.1rem;
+        }
+
+        .otp-inputs {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .otp-inputs input {
+            width: 50px;
+            height: 50px;
+            font-size: 24px;
+            text-align: center;
+            border: 2px solid #007bff;
+            border-radius: 8px;
+            outline: none;
+            transition: 0.2s ease;
+        }
+
+        .otp-inputs input:focus {
+            border-color: #0056b3;
+            box-shadow: 0 0 5px #0056b3;
+        }
+
+        .min button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .min button:hover {
+            background-color: #0056b3;
+        }
+
+        .min p {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .min a {
+            display: block;
+            text-align: center;
+            margin-top: 10px;
+            text-decoration: none;
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        .min a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="max">
+        <h1>HELLO TEACHER</h1>
+        <h2>Verify your OTP</h2>
+    </div>
+
+    <div class="min">
+        <b>Enter OTP</b>
+        <form action="#">
+            <div class="otp-inputs">
+                <input id="otp" type="number" min="0" max="9" oninput="this.value=this.value.slice(0,1)">
+                <input id="otp1"  type="number" min="0" max="9" oninput="this.value=this.value.slice(0,1)">
+                <input id ="otp2"type="number" min="0" max="9" oninput="this.value=this.value.slice(0,1)">
+                <input id="otp3"    type="number" min="0" max="9" oninput="this.value=this.value.slice(0,1)">
+            </div>
+            <button onclick="verify()" type="button">VERIFY</button>
+        </form>
+
+        <p>KINDLY ENTER THE OTP SENT ON YOUR REGISTERED MOBILE NUMBER.</p>
+        <a href="#">Resend OTP</a>
+    </div>
+<script src="./JAVA.js"></script>
+</body>
+</html>
